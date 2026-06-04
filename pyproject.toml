@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alarm-clock-cli"
+version = "1.0.0"
+description = "A Python CLI alarm clock with JSON persistence"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+alarm-clock = "alarm_clock.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
