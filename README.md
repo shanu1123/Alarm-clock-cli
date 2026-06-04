@@ -216,7 +216,3 @@ All tests use `tmp_path` fixtures — no state written to your home directory.
 7. Rich terminal output with `rich` (optional dependency)
 
 ---
-
-## Screen Recording Walkthrough Script
-
-> See `NARRATION_SCRIPT.md` for the full narration.
